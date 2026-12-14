@@ -35,3 +35,11 @@ test("Privacy explains the opt-out and the separate trophy services", () => {
     assert.ok(html.includes(phrase), phrase);
   }
 });
+
+test("Privacy states the configured retention periods and how new activity affects them", () => {
+  const html = read("sheepgate/privacy/index.html");
+  assert.match(html, /individual gameplay events for 2 months/);
+  assert.match(html, /user-level data[^.]*for 14 months/);
+  assert.match(html, /Each new event restarts the 14-month period for that identifier/);
+  assert.match(html, /does not extend the 2-month period for earlier events/);
+});
