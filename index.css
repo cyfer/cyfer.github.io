@@ -331,6 +331,7 @@
   line-height: 52px;
 }
 .home-apps-grid {
+  gap: 32px;
   width: 100%;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -364,6 +365,11 @@
   height: auto;
   max-width: 460px;
   object-fit: contain;
+}
+.home-sheepgate img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
 }
 .home-app-details {
   gap: 24px;

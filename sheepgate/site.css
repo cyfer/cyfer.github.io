@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+  --pine: #154e40;
+  --ink: #20372f;
+  --line: #dce4da;
+  --paper: #fffefa;
+  background: var(--paper);
+  color: var(--ink);
+  font: 112.5%/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #126353; text-underline-offset: .19em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid #ae5313; outline-offset: 4px; }
+header, footer, main { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+header, nav, .brand { display: flex; align-items: center; gap: .8rem; }
+header { justify-content: space-between; padding-block: 1.1rem; border-bottom: 1px solid var(--line); }
+.brand { font-size: 1.2rem; font-weight: 800; text-decoration: none; color: var(--pine); letter-spacing: -.04em; }
+.brand img { border-radius: 26%; }
+nav { font-weight: 650; font-size: .9rem; gap: 1.3rem; }
+nav a { padding-block: .5rem; text-decoration: none; }
+nav a[aria-current], nav a:hover { text-decoration: underline; text-decoration-color: #e19911; text-decoration-thickness: 3px; text-underline-offset: .42em; }
+main { max-width: 40rem; margin-block: clamp(2rem, 6vw, 4.5rem); }
+h1, h2 { color: var(--pine); line-height: 1.12; letter-spacing: -.038em; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.35rem); margin: .2em 0; }
+h2 { font-size: 1.46rem; margin: 1.65em 0 .55em; }
+p { margin: .8rem 0; }
+li + li { margin-top: .45em; }
+ul { padding-left: 1.35rem; }
+li::marker { color: #94600c; }
+time, footer, .eyebrow { color: #52675d; font-size: .85rem; }
+.eyebrow { font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.summary { background: #fff3cf; border-left: .28rem solid #edab2d; padding: 1.15rem 1.35rem; margin: 1.6rem 0; border-radius: 0 .9rem .9rem 0; }
+.banner { width: 100%; height: auto; display: block; border-radius: 1.2rem; margin-bottom: 2rem; }
+footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.3rem; }
+footer p { margin: .4rem 0; }
+@media (max-width: 36rem) {
+  :root { font-size: 100%; }
+  header { flex-direction: column; align-items: flex-start; gap: .4rem; padding-bottom: .6rem; }
+  nav { width: 100%; gap: .6rem; justify-content: space-between; flex-wrap: wrap; }
+  .brand img { width: 44px; height: 44px; }
+}
+@media print {
+  header, .banner { display: none; }
+  main { max-width: none; margin-block: 0; }
+  h2 { break-after: avoid; }
+  :root { font-size: 11pt; }
+}
