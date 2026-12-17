@@ -142,6 +142,15 @@ test("Interviewee offers Google Play as its only store", () => {
   assert.doesNotMatch(card, /apps\.apple\.com|app-store-badge/);
 });
 
+test("Sheep Gate links to its iOS listing with the App Store badge", () => {
+  const card = html.split('class="home-app-card home-sheepgate">')[1]?.split("</article>")[0];
+  const link = linkFor("https://apps.apple.com/us/app/sheep-gate-flock-puzzles/id6846853765");
+  assert.ok(link && card?.includes(link));
+  assert.ok(link.includes('aria-label="Download Sheep Gate on the App Store"'));
+  assert.ok(link.includes('src="public/app-store-badge.svg"'));
+  assert.ok(link.includes('rel="noopener noreferrer"'));
+});
+
 const css = readFileSync(projectFile("index.css"), "utf8");
 
 test("homepage navigation points to real sections and a contact address", () => {
