@@ -3,11 +3,19 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sheep Gate — Player support | Cyfertek</title>
-    <meta name="description" content="Get help with Sheep Gate, your saved farm, trophies and game settings. Contact Cyfertek player support.">
+    <title>Sheep Gate — Flock Puzzles | Cyfertek</title>
+    <meta name="description" content="Guide nine lambs home through 60 offline puzzles. Watch Sheep Gate gameplay, download for iOS or Android, or get player support.">
     <link rel="canonical" href="https://cyfertek.com/sheepgate/">
     <link rel="icon" type="image/png" href="/sheepgate/icon.png">
     <link rel="stylesheet" href="/sheepgate/site.css">
+    <meta property="og:title" content="Sheep Gate · Flock Puzzles">
+    <meta property="og:description" content="Can you guide every sheep home? Try 60 offline puzzles on iOS and Android.">
+    <meta property="og:image" content="https://cyfertek.com/sheepgate/meadow.png">
+    <meta property="og:url" content="https://cyfertek.com/sheepgate/">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/sheepgate/landing.css">
+    <link rel="stylesheet" href="/sheepgate/links.css">
+    <script defer src="/sheepgate/count.js"></script>
   </head>
   <body>
     <header>
@@ -16,30 +24,78 @@
         Sheep Gate
       </a>
       <nav aria-label="Sheep Gate">
-        <a href="/sheepgate/" aria-current="page">Support</a>
+        <a href="/sheepgate/#support">Support</a>
         <a href="/sheepgate/privacy/">Privacy</a>
         <a href="/sheepgate/terms/">Terms</a>
       </nav>
     </header>
-    <main>
-      <img class="banner" src="/sheepgate/meadow.png" width="1024" height="500" alt="Sheep Gate">
-      <div class="eyebrow">Sheep Gate · Flock Puzzles</div>
-      <h1>Player support</h1>
-      <p>Tap an arrow before a sheep reaches it to guide the sheep to the pen with the matching symbol. Tap <strong>?</strong> before starting a level to revisit its instructions.</p>
+    <main data-sheep-landing>
+      <section class="intro" aria-labelledby="game">
+        <div>
+          <img class="banner" src="/sheepgate/meadow.png" width="1024" height="500" alt="Sheep Gate">
+          <div class="eyebrow">Sheep Gate · Flock Puzzles</div>
+          <h1 id="game">Can you guide every sheep home?</h1>
+          <p>Tap a gate to turn it. Match each sheep to its pen before the next one arrives. Play 60 puzzles offline at your own pace.</p>
+          <div class="stores">
+            <a data-sheep-store="ios" href="https://apps.apple.com/app/id6846853765" rel="noopener noreferrer">
+              <img src="/public/app-store-badge.svg" alt="Download Sheep Gate on the App Store">
+            </a>
+            <a data-sheep-store="android" href="https://play.google.com/store/apps/details?id=com.cyfertek.sheepgate" rel="noopener noreferrer">
+              <img class="play" src="/public/google-play-badge.png" alt="Get Sheep Gate on Google Play">
+            </a>
+          </div>
+        </div>
+        <figure class="demo">
+          <video controls playsinline muted preload="none" width="540" height="960" poster="/sheepgate/preview.jpg" aria-label="Sheep Gate gameplay" aria-describedby="demo-caption">
+            <source src="/sheepgate/gates.mp4" type="video/mp4">
+            <a href="/sheepgate/gates.mp4">Watch the gameplay video</a>
+          </video>
+          <figcaption id="demo-caption">One gate in Level 1. Two linked gates in Level 55, shown at 3× speed.</figcaption>
+        </figure>
+      </section>
+      <section aria-labelledby="screens">
+        <h2 id="screens">From the first gate to a full farm</h2>
+        <div class="gallery">
+          <figure>
+            <img src="/sheepgate/01-linked-gates.jpg" alt="A chain links two gates above four pens marked with shapes." width="540" height="960" loading="lazy">
+            <figcaption><strong>Time your taps</strong>When two gates turn together, watch both paths before you tap.</figcaption>
+          </figure>
+          <figure>
+            <img src="/sheepgate/08-my-flock.jpg" alt="The flock album with Daisy, Biscuit, Sprout and six more sheep." width="540" height="960" loading="lazy">
+            <figcaption><strong>Meet the flock</strong>Collect nine special sheep. Look for Sprout’s little green leaf.</figcaption>
+          </figure>
+          <figure>
+            <img src="/sheepgate/04-my-farm.jpg" alt="The flock in a meadow beside a red barn, a windmill and a Ferris wheel." width="540" height="960" loading="lazy">
+            <figcaption><strong>Grow your farm</strong>Earn stars and watch your meadow fill with new places for the flock to explore.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <nav class="flock-links" aria-label="Follow Sheep Gate">
+        <span>Follow Sheep Gate</span>
+        <a href="https://www.instagram.com/sheepgategame/" target="_blank" rel="noopener noreferrer" title="Instagram"><img src="/sheepgate/siInstagram.svg" alt="Instagram" width="22" height="22"></a>
+        <a href="https://www.tiktok.com/@sheepgategame" target="_blank" rel="noopener noreferrer" title="TikTok"><img src="/sheepgate/siTiktok.svg" alt="TikTok" width="22" height="22"></a>
+        <a href="https://www.youtube.com/channel/UC38D1dfQwRPfwtEKTv-_2WQ" target="_blank" rel="noopener noreferrer" title="YouTube"><img src="/sheepgate/siYoutube.svg" alt="YouTube" width="22" height="22"></a>
+        <a href="https://www.facebook.com/profile.php?id=61597972891751" target="_blank" rel="noopener noreferrer" title="Facebook"><img src="/sheepgate/siFacebook.svg" alt="Facebook" width="22" height="22"></a>
+      </nav>
+      <section class="help" aria-labelledby="support">
+        <h2 id="support" tabindex="-1">Player support</h2>
+        <p>Tap an arrow before a sheep reaches it to guide the sheep to the pen with the matching symbol. Tap <strong>?</strong> before starting a level to revisit its instructions.</p>
 
-      <h2>How do I change the speed?</h2>
-      <p>Tap the speed button before or during a level to cycle between 1×, 1.5× and 0.75×. Your choice carries over to the next level. You can also turn on <strong>Reduced motion</strong> in Settings.</p>
+        <h3>How do I change the speed?</h3>
+        <p>Tap the speed button before or during a level to cycle between 1×, 1.5× and 0.75×. Your choice carries over to the next level. You can also turn on <strong>Reduced motion</strong> in Settings.</p>
 
-      <h2>Can I restore my farm?</h2>
-      <p>Your progress is saved on your device. Check your device backups before deleting the app or switching phones. Game Center and Google Play Games can sync achievements, but they cannot restore your stars, farm or unlocked levels.</p>
+        <h3>Can I restore my farm?</h3>
+        <p>Your progress is saved on your device. Check your device backups before deleting the app or switching phones. Game Center and Google Play Games can sync achievements, but they cannot restore your stars, farm or unlocked levels.</p>
 
-      <h2>Can I turn off analytics?</h2>
-      <p>Yes. On mobile, open <strong>Settings → Game analytics</strong> and select <strong>No analytics</strong>. All levels and rewards are still available. Read the <a href="/sheepgate/privacy/">Privacy Policy</a> for more about these choices.</p>
+        <h3>Can I turn off analytics?</h3>
+        <p>Yes. On mobile, open <strong>Settings → Game analytics</strong> and select <strong>No analytics</strong>. All levels and rewards are still available. Read the <a href="/sheepgate/privacy/">Privacy Policy</a> for more about these choices.</p>
 
-      <h2>How do I get help?</h2>
-      <p>Email <a href="mailto:info@cyfertek.com?subject=Sheep%20Gate%20support">info@cyfertek.com</a> with your device model, software version, level number and what happened. Please leave out passwords, payment information and other private details.</p>
+        <h3>How do I get help?</h3>
+        <p>Email <a href="mailto:info@cyfertek.com?subject=Sheep%20Gate%20support">info@cyfertek.com</a> with your device model, software version, level number and what happened. Please leave out passwords, payment information and other private details.</p>
+      </section>
     </main>
     <footer>
+      <p>We count page views and store link clicks by channel using Cloudflare, without cookies or visitor IDs. These counts are separate from optional game analytics.</p>
       <p><a href="/">Cyfertek Ltd</a> · <a href="/sheepgate/privacy/">Privacy Policy</a> · <a href="/sheepgate/terms/">Terms of Service</a></p>
       <p>Registered in England and Wales under company number <a href="https://find-and-update.company-information.service.gov.uk/company/11625711">11625711</a>.</p>
       <p>Our registered office is at 1/307 Garratt Lane, London, SW18 4DX, United Kingdom.</p>

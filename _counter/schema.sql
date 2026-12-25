@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS counts (
+  day TEXT NOT NULL,
+  source TEXT NOT NULL,
+  event TEXT NOT NULL,
+  total INTEGER NOT NULL,
+  PRIMARY KEY(day, source, event)
+) WITHOUT ROWID;

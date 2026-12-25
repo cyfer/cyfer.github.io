@@ -1,0 +1,13 @@
+{
+  "name": "sheepgate-counts",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "sheepgate-counts",
+    "database_id": "7253cce1-6fff-4da7-b07a-0be98291b60a"
+  }]
+}
