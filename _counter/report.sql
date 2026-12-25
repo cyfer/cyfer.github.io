@@ -1,4 +1,4 @@
--- UTC totals. Exclude one labelled smoke test made before the website launch.
+/* UTC totals. Exclude one labelled smoke test made before the website launch. */
 WITH daily AS (
  SELECT day, source, event, total - CASE
    WHEN day='2026-12-25' AND source='cyfertek' AND event='visit' THEN 1 ELSE 0 END AS n
