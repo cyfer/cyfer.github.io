@@ -1,0 +1,14 @@
+{
+  "name": "transcribee-cyfertek-counts",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-25",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Keep the corporate site's counters aggregate-only, without request logs.
+  "observability": { "enabled": false },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "transcribee-cyfertek-counts",
+    "database_id": "45618166-2b7f-4bac-b80d-a6a2a818d5c7"
+  }]
+}
