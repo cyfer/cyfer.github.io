@@ -142,6 +142,23 @@ test("Interviewee offers Google Play as its only store", () => {
   assert.doesNotMatch(card, /apps\.apple\.com|app-store-badge/);
 });
 
+test("Interviewee links to its own social profiles with accessible labels", () => {
+  const card = html.split("<article ").find(part => part.includes(">Interviewee</h3>"))?.split("</article>")[0];
+  assert.match(card, /aria-label="Follow Interviewee"/);
+  for (const [platform, href] of [
+    ["Instagram", "https://www.instagram.com/getinterviewee/"],
+    ["TikTok", "https://www.tiktok.com/@intervieweeapp"],
+    ["YouTube", "https://www.youtube.com/@getinterviewee"],
+  ]) {
+    const link = linkFor(href);
+    assert.ok(link && card.includes(link), platform);
+    assert.ok(link.includes('aria-label="Interviewee on ' + platform + '"'));
+    assert.match(link, /target="_blank"/);
+    assert.match(link, /rel="noopener noreferrer"/);
+    assert.doesNotMatch(link, /data-transcribee/);
+  }
+});
+
 test("Sheep Gate links to both stores with matching badges", () => {
   const card = html.split('class="home-app-card home-sheepgate">')[1]?.split("</article>")[0];
   const play = linkFor("https://play.google.com/store/apps/details?id=com.cyfertek.sheepgate");
