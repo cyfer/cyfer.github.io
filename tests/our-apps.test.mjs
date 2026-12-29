@@ -54,6 +54,13 @@ test("Our Apps appears between the introduction and Services", () => {
   assert.match(html, /<article class="home-app-card">/);
 });
 
+test("homepage referral URLs declare the clean Cyfertek URL as their only canonical", () => {
+  const head = html.match(/<head>([\s\S]*?)<\/head>/i)[1];
+  const canonicals = head.match(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi) ?? [];
+  assert.equal(canonicals.length, 1);
+  assert.match(canonicals[0], /\bhref=["']https:\/\/cyfertek\.com\/["']/);
+});
+
 test("the page requests the current version of the home-page stylesheet", () => {
   const currentCss = readFileSync(projectFile("index.css"));
   const cssVersion = createHash("sha256").update(currentCss).digest("hex").slice(0, 8);
